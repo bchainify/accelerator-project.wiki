@@ -1,4 +1,4 @@
-![Bchainfiy **Bikes-on-Chain** a niche Supply Chain Solution](https://github.com/bchainify/chainlink-supply-chain/blob/main/mktg/bchainify-bikes-on-chain.png) Inspired from our [bchainify-supply-chain](https://github.com/bchainify/chainlink-supply-chain/wiki) project.  A Decentralized Finance (DeFi) supply chain solution for a fairtrade peer-to-peer token economy using [Chainlink's Secure and Private Blockchain Middleware Platform](https://chain.link/) and submitted in the [Chainlink Hackathon Spring 2021](https://chain.link/hackathon)
+![Bchainfiy **Bikes-on-Chain** a niche Supply Chain Solution](https://github.com/bchainify/chainlink-supply-chain/blob/main/mktg/bchainify-bikes-on-chain.png) Inspired from our [bchainify-supply-chain](https://github.com/bchainify/chainlink-supply-chain/wiki) project, a Decentralized Finance (DeFi) supply chain solution for a fairtrade peer-to-peer token economy using [Chainlink's Secure and Private Blockchain Middleware Platform](https://chain.link/) and submitted in the [Chainlink Hackathon Spring 2021](https://chain.link/hackathon)
 
 ## Inspiration
 
