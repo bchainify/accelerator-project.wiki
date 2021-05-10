@@ -2,7 +2,7 @@
 
 **May 9, 2021**
 
->  “A modern-day Maginot Line describes today’s supply chain, ineffective and being circumvented all the time. .”          
+>  “_A modern-day Maginot Line describes today’s supply chain, ineffective and being circumvented all the time._”          
    — Marlene Veum, Bchainify Cofounder & Team Member
 
 ## Team Vision
@@ -13,7 +13,7 @@ Our vision is to unite consumer-distributor communities and BUIDL’ers to advan
 
 The team originally met at the [Wyoming Hackathon 2020](https://wyohackathon.io/) and won the [WyoHackathon 2020 Blockchain Voting Challenge](https://devpost.com/software/wyvote2020-cjaqm2).  The team also placed in two categories at [ETHDenver & ColoradoJam 2021](https://ethdenver2021.devfolio.co/submissions?prizes=Impact%2520Bounties) with their [Token MEME](https://devfolio.co/submissions/token-meme-9c10) project, aimed to educate the next generation about blockchain and cryptocurrency.   We recently developed [Chainvote](https://github.com/bchainify/chainvote-solana) a Corporate Governance dApp for the [Solana Foundation x Serum DeFi Hackathon 2021](https://solana.com/defi), and a [Market-on-Chain](https://github.com/bchainify/chainlink-supply-chain/wiki) supply chain dApp for the [Chainlink Spring 2021 Hackathon](https://chain.link/hackathon).   
 
-We are a diverse blockchain team that focuses on using the next generation of decentralized technologies and platforms for secure, open, transparent, and reliable peer-to-peer decentralized applications (dApps) for people like us, for us, because of us, **a new virtual market place community!**
+We are a diverse blockchain team that focuses on using the next generation of decentralized technologies and platforms for secure, open, transparent, and reliable peer-to-peer decentralized applications (dApps) for people _like us_, _for us_, _because of us_, **a new virtual market place community!**
 
 Our team is composed of bike enthusiasts so we are building a niche-market-on-chain for Bike parts called **`Bikes-on-Chain’** to demonstrate the power of fulfilling market supply chain shortages in a peer-to-peer decentralized marketplace.
 
