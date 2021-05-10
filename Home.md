@@ -11,7 +11,7 @@ We want to take our **#market-on-chain** dApp to the next level by focusing on n
 
 ## Team Vision
 
-Our vision is to unite consumer-distributor communities and BUIDL’ers to advance cognoscenti peer-to-peer economies and culture by building and sharing goods and services using blockchain technologies in our virtual marketplace community platform.  We aim to build a platform that incorporates a new proof-of-supply consensus algorithm for autonomous supply management with "have" and "want" time-stamped geographical indicators and eventually global market peer-driven predictions for new goods, services, and inventions.
+Our vision is to unite consumer-distributor communities and BUIDL’ers to advance cognoscenti peer-to-peer economies and culture by building and sharing goods and services using blockchain technologies in our virtual marketplace community platform.  We aim to build a platform that incorporates a new proof-of-supply consensus algorithm for autonomous _**broadcast-balance-build**_ supply management with "have" and "want" time-stamped geographical indicators and eventually global market peer-driven predictions for new goods, services, and inventions.
 
 ## Team Description
 
