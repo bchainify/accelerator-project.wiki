@@ -22,9 +22,6 @@ Our team is composed of bike enthusiasts so we are building a niche-market-on-ch
 
 ## The Problem & Solution
 
-“A modern-day Maginot Line describes today’s supply chain, ineffective and being circumvented all the time.”
-~Marlene Veum, Bchainify Cofounder
-
 Analogous to how retail investors are upsetting Wall Street with new mediums of social trading, outplaying traditional institutions, our target user-base is "cognoscenti'' experts, hobbyists, and aficionados in a particular marketplace aka specialty or vertical, for a good or service.  Current traditional platforms such as eBay, Craiglist, Amazon, and even more recent blockchain marketplace platforms such as OpenSea do not allow holders of "a good" to broadcast and visualize inventory; track or predict supply chain trends and market needs; or predict new creation, production, and distribution with a trusted peer-to-peer driven autonomous network. A unified cognoscenti-peer-to-peer platform is needed.
 
 Today’s global supply chain unfairly drives competition and manipulates value and supply. They are complex and lack transparency making them subject to manipulation, delays, errors, and fraud.  Our team wanted to tackle the problem of supply chain for specialized industries and areas of expertise.  
