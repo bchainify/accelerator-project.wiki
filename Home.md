@@ -26,7 +26,7 @@ Analogous to how retail investors are upsetting Wall Street with new mediums of 
 
 Today’s global supply chain unfairly drives competition and manipulates value and supply. They are complex and lack transparency making them subject to manipulation, delays, errors, and fraud.  Our team wanted to tackle the problem of supply chain for specialized industries and areas of expertise.  
 
-Our idea was first unveiled in March 2021 as a Hackathon project, Market-on-Chain supply chain dApp for the Chainlink Spring 2021 Hackathon.  We showcased two user stories from expert enthusiasts, (collectibles and bikes) to show an alternative decentralized market-on-chain approach using off-chain Oracles and a well-known blockchain platform to demonstrate peer-to-peer specialty supply chain management.  
+Our idea was first unveiled in March 2021 as a Hackathon project, [Market-on-Chain](https://github.com/bchainify/chainlink-supply-chain) supply chain dApp for the Chainlink Spring 2021 Hackathon.  We showcased two user stories from expert enthusiasts, (collectibles and bikes) to show an alternative decentralized market-on-chain approach using off-chain Oracles and a well-known blockchain platform to demonstrate peer-to-peer specialty supply chain management.  
 
 Our solution uses Oracles to pull in product information from multiple off-chain data sources including:
 
