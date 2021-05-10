@@ -1,4 +1,8 @@
-![Bchainfiy **Bikes-on-Chain** a niche Supply Chain Solution](https://github.com/bchainify/chainlink-supply-chain/blob/main/mktg/bchainify-bikes-on-chain.png) inspired from out #bchainify-supply-chain project.  A DeFi (Decentralized Finance) supply chain solution for a fairtrade peer-to-peer token economy using [Chainlink's Seucure and Private Blockchain Middleware Platform](https://chain.link/) and submitted in the [Chainlink Hackathon Spring 2021](https://chain.link/hackathon)
+![Bchainfiy **Bikes-on-Chain** a niche Supply Chain Solution](https://github.com/bchainify/chainlink-supply-chain/blob/main/mktg/bchainify-bikes-on-chain.png) inspired from our [bchainify-supply-chain](https://github.com/bchainify/chainlink-supply-chain/wiki) project.  A Decentralized Finance (DeFi) supply chain solution for a fairtrade peer-to-peer token economy using [Chainlink's Secure and Private Blockchain Middleware Platform](https://chain.link/) and submitted in the [Chainlink Hackathon Spring 2021](https://chain.link/hackathon)
+
+## Inspiration
+
+We want to take our **#market-on-chain** dApp to the next level by focusing on niche market areas. Our team is composed of bike enthusiasts so we are building a niche market-on-chain for Bike parts called **`Bikes-on-Chain’** to demonstrate the power of fulfilling [market supply chain shortages](https://www.bicycling.com/news/a34587945/coronavirus-bike-shortage/) in a peer-to-peer decentralized marketplace.  There are unlimited use cases in the niche goods, collectibles, and makerspace and we aim to build a platform that disrupts the law of supply-and-demand with centralized supply chains in favor of a Web3 **broadcast-balance-build** decentralized supply chain model.  We have submitted our application for Tachyon's Filecoin Launchpad Accelerator program to get advisory services, seed capital, tools, mentorship, and programming assistance to realize our dream.
 
 **May 9, 2021**
 
@@ -15,13 +19,11 @@ The team originally met at the [Wyoming Hackathon 2020](https://wyohackathon.io/
 
 We are a diverse blockchain team that focuses on using the next generation of decentralized technologies and platforms for secure, open, transparent, and reliable peer-to-peer decentralized applications (dApps) for people _like us_, _for us_, _because of us_, **a new virtual market place community!**
 
-Our team is composed of bike enthusiasts so we are building a niche-market-on-chain for Bike parts called **`Bikes-on-Chain’** to demonstrate the power of fulfilling market supply chain shortages in a peer-to-peer decentralized marketplace.
-
 ## The Problem & Solution
 
 Analogous to how retail investors are upsetting Wall Street with new mediums of social trading, outplaying traditional institutions, our target user-base is "cognoscenti'' experts, hobbyists, and aficionados in a particular marketplace aka specialty or vertical, for a good or service.  Current traditional platforms such as eBay, Craiglist, Amazon, and even more recent blockchain marketplace platforms such as OpenSea do not allow holders of "a good" to broadcast and visualize inventory; track or predict supply chain trends and market needs; or predict new creation, production, and distribution with a trusted peer-to-peer driven autonomous network. A unified cognoscenti-peer-to-peer platform is needed.
 
-Today’s global supply chain unfairly drives competition and manipulates value and supply. They are complex and lack transparency making them subject to manipulation, delays, errors, and fraud.  Our team wanted to tackle the problem of supply chain for specialized industries and areas of expertise.  
+Today’s global supply chain unfairly drives competition and manipulates value and supply. They are complex and lack transparency making them subject to manipulation, delays, errors, and fraud.  Our team wanted to tackle the problem of the supply chain for specialized industries and areas of expertise.  
 
 Our idea was first unveiled in March 2021 as a Hackathon project, [Market-on-Chain](https://github.com/bchainify/chainlink-supply-chain) supply chain dApp for the Chainlink Spring 2021 Hackathon.  We showcased two user stories from expert enthusiasts, (collectibles and bikes) to show an alternative decentralized market-on-chain approach using off-chain Oracles and a well-known blockchain platform to demonstrate peer-to-peer specialty supply chain management.  
 
