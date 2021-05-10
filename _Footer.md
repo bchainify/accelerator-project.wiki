@@ -1,5 +1,5 @@
 ## Our Team
-We are a global team that uses our time, talent, and passion to develop solutions for social impact using emerging technologies.
+We are a global team that uses our time, talent, and passion to develop solutions for social impact and open markets using emerging technologies.
 
 **Leadership Team**
 * [Javad Afshar](https://www.linkedin.com/in/javad-afshar-75a1981), Advisor & Interim CEO, USA
