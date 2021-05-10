@@ -2,7 +2,7 @@
 We are a global team that uses our time, talent, and passion to develop solutions for social impact using emerging technologies.
 
 **Leadership Team**
-* [Javad Afshar](https://www.linkedin.com/in/javad-afshar-75a1981), Advisor & Interim CEO, USA* 
+* [Javad Afshar](https://www.linkedin.com/in/javad-afshar-75a1981), Advisor & Interim CEO, USA
 * [Marlene Veum](https://www.linkedin.com/in/marleneveum), Bchainify Cofounder, USA
 * [Kristine Mallari](https://www.linkedin.com/in/kristinemallari), Bchainify Cofounder, USA 
 * [Bill Irvine](https://www.linkedin.com/in/bill-irvine-mba-pe), Bike Industry Supply Chain Advisor, USA
